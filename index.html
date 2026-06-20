@@ -128,7 +128,7 @@ button {
     </div>
 </div>
 
-<h1>Hi Princess Mikyla ❤️</h1>
+<h1>Hi Retha ❤️</h1>
 <p>Tap the gifts 🎁</p>
 
 <button onclick="openBox(1)">Gift 1 🎁</button>
@@ -143,9 +143,10 @@ button {
 
 <!-- Slideshow -->
 <div class="slideshow">
-    <img src="img1.jpg">
-    <img src="img2.jpg">
-    <img src="img3.jpg">
+    <img src="img_1.jpeg">
+    <img src="img_2.jpeg">
+    <img src="img_3.jpeg">
+    <img src="img_4.jpeg">
 </div>
 
 <!-- Final Question -->
@@ -156,19 +157,7 @@ button {
     <button id="noBtn" onclick="moveNo()">No 😅</button>
 </div>
 
-<!-- SECRET LOCK -->
-<div id="secretLock" class="box">
-    <h2>🔐 One Last Secret</h2>
-    <p>Enter something special to us…</p>
 
-    <input type="text" id="secretInput" placeholder="Type here..."
-    style="padding:10px; border-radius:10px; border:none; width:70%; text-align:center;">
-
-    <br><br>
-    <button onclick="checkSecret()">Unlock ❤️</button>
-
-    <p id="secretMessage"></p>
-</div>
 
 <!-- Music -->
 <audio id="music" loop>
@@ -224,7 +213,7 @@ function openBox(num){
     }
 
     if(num === 4){
-        typeText("text4", "No matter what happens… I’m still choosing you. Always ❤️");
+        typeText("text4", "No matter what happens… I’m still choosing you. Always my friend ❤️");
 
         setTimeout(()=>{
             document.getElementById("finalQuestion").style.display = "block";
@@ -249,7 +238,7 @@ function sayYes(){
     document.body.innerHTML = `
         <div class="final">
             <h1>❤️ I KNEW IT ❤️</h1>
-            <h2>You made me the happiest person alive</h2>
+            <h2>❤️❤️❤️HAPPIEST BIRTHDAY TO YOU MY FRIEND❤️❤️❤️</h2>
             <p>I love you ❤️</p>
         </div>
     `;
